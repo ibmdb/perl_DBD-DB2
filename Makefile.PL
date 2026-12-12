@@ -24,6 +24,8 @@ my %opts = (
        ? ( 'CAPI' => 'TRUE', )
        : (),
     'OBJECT'       => '$(O_FILES)',
+    'CONFIGURE_REQUIRES' => { 'DBI' => '0', 'ExtUtils::MakeMaker' => '0' },
+    'PREREQ_PM'          => { 'DBI' => '0' },
 );
 
 # --- Introduction

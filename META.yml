@@ -6,6 +6,10 @@ version_from: DB2.pm
 license:      apache_2_0
 installdirs:  site
 requires:
+    DBI:                         0
+configure_requires:
+    DBI:                         0
+    ExtUtils::MakeMaker:         0
 
 distribution_type: module
 generated_by: ExtUtils::MakeMaker version 6.30
